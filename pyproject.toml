@@ -1,0 +1,6 @@
+[project]
+name = "virtual-companion"
+version = "0.1.0"
+description = "Modular scaffold for a two-way voice companion."
+readme = "README.md"
+dependencies = []

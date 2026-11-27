@@ -1,0 +1,9 @@
+# Core Foundation
+pydantic
+pydantic-settings
+
+# Testing
+pytest
+
+# Google Gemini API
+google-genai
